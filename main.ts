@@ -1,4 +1,12 @@
 // printer-answers — "The Printer Finally Answers" (make.fun, program/v1).
+//
+// The chosen line (85 characters):
+//   "Thump me once more and I'll print your browser history — all 214 pages, single-sided."
+// Why it fits the brief: it is the printer's own voice — weary, literal and
+// faintly passive-aggressive — and the comeback lands in a single read with
+// no setup and no recycled paper-jam punchline. The threat is the joke: the
+// machine that has counted every sheet it ever fed finally answers back.
+//
 // Reads the single printer comeback line from one-line.txt, checks it
 // against the competition gate (UTF-8 text, 1-240 characters, exactly one
 // line, not blank, ends with terminal punctuation), then writes it to
